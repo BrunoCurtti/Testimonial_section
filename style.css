@@ -1,13 +1,9 @@
-        body{
+        html {
             background-color: hsl(210, 46%, 95%);
-            width: 1240px;
-            height:540px;
-            margin-left: 50px;
-            margin-right: 150px;
-            margin-top: 120px;
-            margin-bottom: 120px;
+            width: 1440px;
+            margin-top: 40px;
             font-size: 13px;
-            font-family: 'Barlow Semi Condensed', sans-serif; 
+            font-family: 'Barlow Semi Condensed', sans-serif;
         }
 
         .direccion-flex {
@@ -18,7 +14,7 @@
 
         .box4 {
             display: flex;
-            justify-content: center;
+            justify-content: flex-end;
             flex-wrap: wrap;
             gap: 20px;
             width: 65%;
@@ -26,12 +22,9 @@
         }
 
         img {
-            width: 30px;
-            height: 30px;
+            height: 35px;
             border-radius: 30px;
-            margin-top: 10px;
-            margin-left: 20px;
-            margin-right: -20px; 
+            margin-right: -20px;
         }
         
         .profilePhoto {
@@ -53,22 +46,22 @@
         /*Sección 1 - Daniel Cliffort*/
         #section1 {
             background-color: hsl(263, 55%, 53%);
-            background-image:url(/img/bg-pattern-quotation.svg);
+            background-image: url(./img/bg-pattern-quotation.svg);
             background-repeat: no-repeat;
             background-position: 80% top;
             background-size: 105px;
-            width: 60%;
-            padding: 15px;
+            width: 50%;
+            padding: 15px 30px;
             border-radius: 10px;
-            color: white; 
-            box-shadow: 10px 10px 10px hsl(0, 0%, 81%);            
+            color: white;
+            box-shadow: 10px 10px 10px hsl(0, 0%, 81%);
         }
 
         /*Sección 2 - Jonathan Walters*/
         #section2 {
             background-color: hsl(217, 19%, 35%);
-            width: 30%;
-            padding: 15px;
+            width: 20%;
+            padding: 15px 30px;
             border-radius: 10px;
             color: white;
             box-shadow: 10px 10px 10px hsl(0, 0%, 81%);
@@ -77,8 +70,8 @@
         /*Sección 3 - Jeanette Harmon*/
         #section3 {
             background-color: hsl(0, 0%, 100%);
-            width: 30%;
-            padding: 15px;
+            width: 20%;
+            padding: 15px 30px;
             border-radius: 10px;
             color: hsla(0, 0%, 0%, 0.700);
             box-shadow: 10px 10px 10px hsl(0, 0%, 81%);
@@ -87,8 +80,8 @@
         /*Sección 4 - Patrick Abrams*/
         #section4 {
             background-color: hsl(219, 29%, 14%);
-            width: 60%;
-            padding: 15px;
+            width: 50%;
+            padding: 15px 30px;
             border-radius: 10px;
             color: white;
             box-shadow: 10px 10px 10px hsl(0, 0%, 81%);
@@ -97,10 +90,9 @@
         /*Sección 5 - Kira Whittle*/
         #section5 {
             background-color: hsl(0, 0%, 100%);
-            display: flex;
-            flex-direction: column;
             width: 15%;
-            padding: 15px;
+            height: -webkit-fill-available;
+            padding: 15px 30px;
             border-radius: 10px;
             color: hsla(0, 0%, 0%, 0.700);
             box-shadow: 10px 10px 10px hsl(0, 0%, 81%);
@@ -109,14 +101,13 @@
         .footer {
             display: flex;
             justify-content: flex-end;
-            margin: 50px 70px; 
+            margin: 30px 70px 0px;
         }
 
         @media (max-width: 600px) {
 
-            body {
+            html {
                 width: 100vw;
-                height:100vh;
             }
 
             .direccion-flex {
@@ -124,8 +115,7 @@
                 flex-direction: column;
                 align-content: center;
                 flex-wrap: wrap;
-                margin-left: auto;
-                margin-right: auto;
+                min-width: 350px
             }
 
             .box4 {
@@ -142,13 +132,12 @@
                 display: flex;
                 width: 86.5%;
                 flex-wrap: wrap;
-                margin-right: auto;
-                margin-top: 40px;
-                margin-bottom: 10rem;
+                margin-top: 20px;
+                margin-bottom: 20px;
                 box-sizing: border-box;
             }
 
             .footer {
-                margin: 0px 70px; 
+                margin: 10px 70px 20px;
             }
         }
